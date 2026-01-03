@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-text font-sans antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold tracking-tight;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 bg-gradient-to-r from-primary to-secondary text-white rounded-lg font-bold shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300;
+  }
+  .card-glass {
+    @apply bg-surface/50 backdrop-blur-lg border border-white/10 rounded-xl p-6 hover:bg-surface/70 transition-colors duration-300;
+  }
+}
